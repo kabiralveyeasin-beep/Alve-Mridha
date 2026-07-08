@@ -1,147 +1,500 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Yeasin Kabir Alve | Professional Portfolio</title>
-      <style>
-         *{
-         margin:0;
-         padding:0;
-         box-sizing:border-box;
-         font-family: Arial, Helvetica, sans-serif;
-         }
-         body{
-         background:#f4f6f9;
-         color:#333;
-         line-height:1.6;
-         }
-         header{
-         background:#1f3c88;
-         color:white;
-         text-align:center;
-         padding:60px 20px;
-         }
-         header h1{
-         font-size:42px;
-         margin-bottom:10px;
-         }
-         header p{
-         font-size:20px;
-         }
-         .container{
-         width:90%;
-         max-width:1100px;
-         margin:30px auto;
-         }
-         section{
-         background:white;
-         padding:30px;
-         margin-bottom:20px;
-         border-radius:10px;
-         box-shadow:0 2px 10px rgba(0,0,0,0.1);
-         }
-         h2{
-         color:#1f3c88;
-         margin-bottom:15px;
-         border-bottom:2px solid #1f3c88;
-         padding-bottom:5px;
-         }
-         ul{
-         padding-left:20px;
-         }
-         .skill-list{
-         display:flex;
-         flex-wrap:wrap;
-         gap:10px;
-         }
-         .skill{
-         background:#1f3c88;
-         color:white;
-         padding:8px 15px;
-         border-radius:20px;
-         }
-         footer{
-         text-align:center;
-         padding:20px;
-         background:#1f3c88;
-         color:white;
-         }
-      </style>
-   </head>
-   <body>
-      <header>
-         <h1>Yeasin Kabir Alve</h1>
-         <p>Assistant Manager</p>
-      </header>
-      <div class="container">
-         <section>
-            <h2>Introduction</h2>
-            <p>
-               I am Yeasin Kabir Alve, a dedicated and motivated business student
-               currently pursuing a Bachelor of Business Administration (BBA) at
-               Green University of Bangladesh. I aspire to build a successful career
-               in management and leadership. My academic background, communication
-               skills, and organizational abilities help me contribute effectively
-               to business operations and team success.
-            </p>
-         </section>
-         <section>
-            <h2>Education</h2>
-            <h3>Green University of Bangladesh</h3>
-            <p>Bachelor of Business Administration (BBA) – Running</p>
-            <br>
-            <h3>M. Baliatoli D.N. College</h3>
-            <p>Higher Secondary Certificate (HSC)</p>
-            <p>Group: Science</p>
-            <p>Result: GPA 4.08 out of 5.00</p>
-            <br>
-            <h3>Barguna Zila School</h3>
-            <p>Secondary School Certificate (SSC)</p>
-            <p>Group: Science</p>
-            <p>Result: GPA 4.50 out of 5.00</p>
-         </section>
-         <section>
-            <h2>Work Experience</h2>
-            <h3>Assistant Manager</h3>
-            <p><strong>Business Operations & Team Coordination</strong></p>
-            <ul>
-               <li>Assisted in daily business operations and workflow management.</li>
-               <li>Coordinated team activities to ensure efficient task completion.</li>
-               <li>Prepared reports and maintained operational records.</li>
-               <li>Supported customer relationship management activities.</li>
-               <li>Helped management with planning, scheduling, and decision-making.</li>
-               <li>Monitored employee performance and productivity.</li>
-            </ul>
-         </section>
-         <section>
-            <h2>Skills</h2>
-            <div class="skill-list">
-               <div class="skill">Leadership</div>
-               <div class="skill">Team Management</div>
-               <div class="skill">Communication</div>
-               <div class="skill">Problem Solving</div>
-               <div class="skill">Time Management</div>
-               <div class="skill">Microsoft Office</div>
-               <div class="skill">Business Analysis</div>
-               <div class="skill">Project Coordination</div>
-            </div>
-         </section>
-         <section>
-            <h2>Additional Information</h2>
-            <ul>
-               <li>Strong interest in business management and entrepreneurship.</li>
-               <li>Quick learner with excellent adaptability.</li>
-               <li>Ability to work effectively in teams and under pressure.</li>
-               <li>Committed to professional growth and continuous learning.</li>
-               <li>Fluent in Bangla and English.</li>
-            </ul>
-         </section>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yeasin Kabir Alve — Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #16233F;
+    --navy-deep: #0E1830;
+    --cream: #F6F3EC;
+    --gold: #B8862E;
+    --gold-light: #D8AE5C;
+    --slate: #4A5164;
+    --line: #DAD3C2;
+    --white: #FFFFFF;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--cream);
+    color: var(--navy);
+    line-height: 1.6;
+  }
+
+  ::selection { background: var(--gold-light); color: var(--navy-deep); }
+
+  a { color: inherit; }
+
+  .eyebrow {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 0.6rem;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    color: var(--navy);
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 5rem 8vw 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -30%;
+    right: -8%;
+    width: 480px;
+    height: 480px;
+    border: 1px solid rgba(216,174,92,0.18);
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    top: -12%;
+    right: 4%;
+    width: 320px;
+    height: 320px;
+    border: 1px solid rgba(216,174,92,0.28);
+    border-radius: 50%;
+  }
+
+  .hero-inner { position: relative; z-index: 1; max-width: 900px; }
+
+  .hero .eyebrow { color: var(--gold-light); }
+
+  .hero h1 {
+    font-size: clamp(2.6rem, 6vw, 4.6rem);
+    line-height: 1.02;
+    color: var(--white);
+    letter-spacing: -0.01em;
+  }
+
+  .hero .role {
+    font-family: 'Space Mono', monospace;
+    font-size: 1rem;
+    color: var(--gold-light);
+    margin-top: 0.9rem;
+    letter-spacing: 0.02em;
+  }
+
+  .hero .profile-text {
+    margin-top: 1.8rem;
+    max-width: 620px;
+    font-size: 1.05rem;
+    color: #C9CEDD;
+    font-weight: 400;
+  }
+
+  .contact-row {
+    margin-top: 2.6rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.4rem 2.4rem;
+    font-size: 0.92rem;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 1.6rem;
+  }
+
+  .contact-row div { display: flex; flex-direction: column; gap: 0.15rem; }
+  .contact-row span.label {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+  }
+
+  /* ===== SECTION SHELL ===== */
+  section.block {
+    padding: 4rem 8vw;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  section.block + section.block { border-top: 1px solid var(--line); }
+
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    gap: 1.2rem;
+    margin-bottom: 2.6rem;
+  }
+
+  .section-head h2 {
+    font-size: 1.9rem;
+  }
+
+  .section-head .num {
+    font-family: 'Space Mono', monospace;
+    color: var(--gold);
+    font-size: 1rem;
+  }
+
+  .section-head::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+
+  /* ===== TIMELINE (Education / Experience) ===== */
+  .timeline { position: relative; padding-left: 2.4rem; }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 8px;
+    bottom: 8px;
+    width: 1px;
+    background: var(--line);
+  }
+
+  .t-item { position: relative; padding-bottom: 2.6rem; }
+  .t-item:last-child { padding-bottom: 0; }
+
+  .t-item::before {
+    content: "";
+    position: absolute;
+    left: -2.4rem;
+    top: 4px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: var(--cream);
+    border: 2px solid var(--gold);
+  }
+
+  .t-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+  }
+
+  .t-head h3 { font-size: 1.28rem; }
+
+  .t-year {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.85rem;
+    color: var(--gold);
+    white-space: nowrap;
+  }
+
+  .t-sub {
+    font-size: 0.92rem;
+    color: var(--slate);
+    margin-top: 0.3rem;
+    font-weight: 500;
+  }
+
+  .t-detail {
+    margin-top: 0.7rem;
+    font-size: 0.94rem;
+    color: var(--navy);
+  }
+
+  .t-detail dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.35rem 0.8rem;
+  }
+  .t-detail dt {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--slate);
+    align-self: baseline;
+  }
+  .t-detail dd { color: var(--navy); }
+
+  .badge {
+    display: inline-block;
+    margin-top: 1.6rem;
+    padding: 0.5rem 1rem;
+    background: var(--navy);
+    color: var(--gold-light);
+    font-family: 'Space Mono', monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    border-radius: 2px;
+  }
+
+  /* ===== SKILLS ===== */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2.6rem;
+  }
+
+  .skill-list { list-style: none; }
+  .skill-list li {
+    position: relative;
+    padding: 0.55rem 0 0.55rem 1.4rem;
+    font-size: 0.96rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .skill-list li:last-child { border-bottom: none; }
+  .skill-list li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-weight: 700;
+  }
+
+  .lang-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.96rem;
+  }
+  .lang-row span.tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--gold);
+    letter-spacing: 0.05em;
+  }
+
+  /* ===== REFERENCES ===== */
+  .ref-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+  }
+  .ref-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    padding: 1.6rem 1.8rem;
+    border-left: 3px solid var(--gold);
+  }
+  .ref-card h3 { font-size: 1.08rem; margin-bottom: 0.3rem; }
+  .ref-card .ref-role { font-size: 0.86rem; color: var(--slate); margin-bottom: 0.15rem; }
+  .ref-card .ref-phone {
+    margin-top: 0.7rem;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.85rem;
+    color: var(--navy);
+  }
+
+  footer {
+    padding: 2.4rem 8vw 3rem;
+    text-align: center;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.78rem;
+    color: var(--slate);
+    letter-spacing: 0.04em;
+  }
+
+  @media (max-width: 640px) {
+    .hero { padding: 3.4rem 6vw 2.8rem; }
+    section.block { padding: 3rem 6vw; }
+    .timeline { padding-left: 1.8rem; }
+    .t-item::before { left: -1.8rem; }
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow">Résumé — 2026</span>
+    <h1>Yeasin Kabir<br>Alve</h1>
+    <div class="role">BBA (Marketing) · Sales &amp; Business Development</div>
+    <p class="profile-text">Motivated BBA student with strong communication, analytical, and problem-solving skills. Eager to apply academic knowledge, gain practical experience, and contribute effectively to organizational success.</p>
+
+    <div class="contact-row">
+      <div>
+        <span class="label">Phone</span>
+        <span>01611235170</span>
       </div>
-      <footer>
-         <p>&copy; 2026 Yeasin Kabir Alve | Professional Portfolio</p>
-      </footer>
-   </body>
+      <div>
+        <span class="label">Email</span>
+        <span>kabiralveyeasin@gmail.com</span>
+      </div>
+      <div>
+        <span class="label">Location</span>
+        <span>West Shewrapara, Mirpur, Dhaka‑1216</span>
+      </div>
+      <div>
+        <span class="label">LinkedIn</span>
+        <span>Yeasin Kabir Alve</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="block" id="education">
+  <div class="section-head">
+    <span class="num">01</span>
+    <h2>Education</h2>
+  </div>
+
+  <div class="timeline">
+    <div class="t-item">
+      <div class="t-head">
+        <h3>Bachelor of Business Administration (B.B.A)</h3>
+        <span class="t-year">2026</span>
+      </div>
+      <div class="t-sub">Green University of Bangladesh</div>
+      <div class="t-detail">
+        <dl>
+          <dt>Major</dt><dd>Marketing</dd>
+          <dt>Status</dt><dd>2nd Semester Running</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="t-item">
+      <div class="t-head">
+        <h3>Higher Secondary School Certificate (H.S.C)</h3>
+        <span class="t-year">2023</span>
+      </div>
+      <div class="t-sub">M Baliatoli DN College</div>
+      <div class="t-detail">
+        <dl>
+          <dt>Group</dt><dd>Science</dd>
+          <dt>Board</dt><dd>Barishal</dd>
+          <dt>Result</dt><dd>4.08 / 5.00</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="t-item">
+      <div class="t-head">
+        <h3>Secondary School Certificate (S.S.C)</h3>
+        <span class="t-year">2021</span>
+      </div>
+      <div class="t-sub">Barguna Zila School</div>
+      <div class="t-detail">
+        <dl>
+          <dt>Group</dt><dd>Science</dd>
+          <dt>Board</dt><dd>Barishal</dd>
+          <dt>Result</dt><dd>4.50 / 5.00</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="experience">
+  <div class="section-head">
+    <span class="num">02</span>
+    <h2>Work Experience</h2>
+  </div>
+
+  <div class="timeline">
+    <div class="t-item">
+      <div class="t-head">
+        <h3>MYRO</h3>
+        <span class="t-year">Feb – Apr 2026</span>
+      </div>
+      <div class="t-sub">Sales Executive</div>
+      <div class="t-detail">
+        <dl>
+          <dt>Address</dt><dd>Adabor Thana, opposite Ring Road, Mohammadpur, Dhaka</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="t-item">
+      <div class="t-head">
+        <h3>Shahidas Ltd. (Beautyology)</h3>
+        <span class="t-year">Feb – Jun 2025</span>
+      </div>
+      <div class="t-sub">Sales Executive</div>
+      <div class="t-detail">
+        <dl>
+          <dt>Address</dt><dd>44, Probal Housing, Ring Road, Mohammadpur, Dhaka</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <span class="badge">★ Expert on I‑DESK Panel</span>
+</section>
+
+<section class="block" id="skills">
+  <div class="section-head">
+    <span class="num">03</span>
+    <h2>Skills &amp; Languages</h2>
+  </div>
+
+  <div class="skills-grid">
+    <ul class="skill-list">
+      <li>Strategic Planning</li>
+      <li>Problem Solving</li>
+      <li>Crisis Management</li>
+      <li>Creative Thinking</li>
+      <li>Brand Development</li>
+    </ul>
+    <ul class="skill-list">
+      <li>Negotiation</li>
+      <li>Customer Orientation</li>
+      <li>Adaptability to Change</li>
+      <li>Word, Excel, PowerPoint</li>
+      <li>Typing Proficient in English</li>
+    </ul>
+    <div>
+      <div class="lang-row"><span>Bangla</span><span class="tag">Fluent</span></div>
+      <div class="lang-row"><span>English</span><span class="tag">Fluent</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="references">
+  <div class="section-head">
+    <span class="num">04</span>
+    <h2>References</h2>
+  </div>
+
+  <div class="ref-grid">
+    <div class="ref-card">
+      <h3>Prof. Dr. Mohammad Shorif Uddin</h3>
+      <div class="ref-role">Vice-Chancellor</div>
+      <div class="ref-role">Green University of Bangladesh</div>
+    </div>
+    <div class="ref-card">
+      <h3>Imran Hosain Shawon</h3>
+      <div class="ref-role">HR Head, Shahidas Ltd. (Beautyology)</div>
+      <div class="ref-phone">+880 1621-077276</div>
+    </div>
+  </div>
+</section>
+
+<footer>Yeasin Kabir Alve — West Shewrapara, Mirpur, Dhaka‑1216</footer>
+
+</body>
 </html>
-```
